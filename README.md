@@ -3,6 +3,8 @@
 Repository containing all files for the Music Box final project for ECE 425, Fall 2026 CSUN
 </p>
 
+<h2>Overview</h2>
+
 <p>
 This project uses the Texas Instruments Tiva C Series TM4C123GH6PM microcontroller to ...
 </p>
